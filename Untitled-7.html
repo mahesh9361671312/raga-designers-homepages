@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Raga Designers | Premium Web Design Agency</title>
+<meta name="description" content="Raga Designers creates premium websites, branding, UI/UX design, SEO growth solutions and responsive digital experiences.">
+<meta name="keywords" content="web design, responsive website, branding, UI UX, SEO, creative agency">
+<meta name="author" content="Raga Designers">
+
+
+<meta property="og:title" content="Raga Designers">
+<meta property="og:description" content="Premium Web Design, Branding & SEO Agency">
+<meta property="og:type" content="website">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--primary:#0f172a;
+--secondary:#111827;
+--accent:#facc15;
+--white:#ffffff;
+--text:#e5e7eb;
+--muted:#94a3b8;
+--glass:rgba(255,255,255,0.08);
+--border:rgba(255,255,255,0.15);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#020617,#0f172a,#111827);
+color:var(--text);
+overflow-x:hidden;
+line-height:1.6;
+}
+
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+
+header{
+position:sticky;
+top:0;
+z-index:999;
+backdrop-filter:blur(14px);
+background:rgba(255,255,255,0.06);
+border-bottom:1px solid var(--border);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo-wrap{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-img{
+width:58px;
+height:58px;
+object-fit:contain;
+border-radius:12px;
+background:#fff;
+padding:4px;
+}
+
+.logo-text{
+font-size:28px;
+font-weight:800;
+color:var(--accent);
+}
+
+nav{
+display:flex;
+gap:24px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+
+.hero{
+min-height:100vh;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+padding:60px 0;
+}
+
+.hero h1{
+font-size:60px;
+line-height:1.2;
+margin-bottom:20px;
+animation:fadeUp 1s ease;
+}
+
+.hero p{
+font-size:18px;
+color:var(--muted);
+margin-bottom:28px;
+animation:fadeUp 1.3s ease;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:var(--accent);
+color:#000;
+font-weight:700;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 15px 30px rgba(250,204,21,.25);
+}
+
+.hero-img{
+height:520px;
+border-radius:24px;
+background:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80') center/cover;
+box-shadow:0 25px 60px rgba(0,0,0,.35);
+animation:zoomIn 1.2s ease;
+}
+
+
+section{
+padding:90px 0;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:55px;
+font-weight:700;
+}
+
+.grid{
+display:grid;
+gap:25px;
+}
+
+.services,
+.portfolio,
+.testimonials{
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+
+.contact{
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+
+.card{
+background:var(--glass);
+border:1px solid var(--border);
+backdrop-filter:blur(12px);
+padding:28px;
+border-radius:18px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+
+.card p{
+color:var(--muted);
+}
+
+.work{
+height:250px;
+border-radius:18px;
+background-size:cover;
+background-position:center;
+transition:.4s;
+}
+
+.work:hover{
+transform:scale(1.03);
+}
+
+
+input,textarea{
+width:100%;
+padding:14px;
+margin-bottom:14px;
+border:none;
+outline:none;
+border-radius:12px;
+background:#ffffff12;
+color:#fff;
+}
+
+input::placeholder,
+textarea::placeholder{
+color:#cbd5e1;
+}
+
+button{
+border:none;
+cursor:pointer;
+width:100%;
+}
+
+
+footer{
+padding:28px;
+text-align:center;
+color:#94a3b8;
+border-top:1px solid var(--border);
+}
+
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes zoomIn{
+from{opacity:0;transform:scale(.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+
+@media(max-width:768px){
+
+.hero,
+.contact{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero-img{
+height:340px;
+}
+
+nav{
+display:none;
+position:absolute;
+top:75px;
+left:0;
+width:100%;
+background:#111827;
+padding:20px;
+flex-direction:column;
+}
+
+nav.show{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.logo-text{
+font-size:22px;
+}
+
+.logo-img{
+width:46px;
+height:46px;
+}
+}
+</style>
+</head>
+
+<body>
+
+
+<header>
+<div class="container navbar">
+
+<div class="logo-wrap">
+<img src="https://ragadesigners.com/img/logo2.png" class="logo-img" alt="Raga Designers Logo">
+<div class="logo-text">Raga Designers</div>
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav id="menu">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+
+<section class="container hero">
+
+<div>
+<h1>Modern Premium Websites That Grow Brands</h1>
+<p>
+We build responsive websites, UI/UX experiences, branding systems, and SEO-ready platforms using HTML, CSS, JavaScript and modern design strategy.
+</p>
+<a href="#contact" class="btn">Start Project</a>
+</div>
+
+<div class="hero-img"></div>
+
+</section>
+
+
+<section id="about">
+<div class="container">
+<h2 class="title">About Us</h2>
+
+<div class="card">
+<p>
+Raga Designers is a premium digital agency focused on web design, branding, development, and growth marketing. We create fast, modern and user-friendly websites.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="title">Services</h2>
+
+<div class="grid services">
+
+<div class="card">
+<h3>Responsive Web Design</h3>
+<p>Mobile, tablet and desktop optimized layouts.</p>
+</div>
+
+<div class="card">
+<h3>Brand Identity</h3>
+<p>Modern logos, visual systems and branding kits.</p>
+</div>
+
+<div class="card">
+<h3>SEO Optimization</h3>
+<p>Better rankings, faster speed and clean SEO code.</p>
+</div>
+
+<div class="card">
+<h3>UI / UX Design</h3>
+<p>Beautiful interfaces with user-first strategy.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="portfolio">
+<div class="container">
+<h2 class="title">Portfolio</h2>
+
+<div class="grid portfolio" id="portfolioGrid"></div>
+
+</div>
+</section>
+
+
+<section id="testimonials">
+<div class="container">
+<h2 class="title">Testimonials</h2>
+
+<div class="grid testimonials">
+
+<div class="card">
+<p>Excellent premium design and quick delivery.</p>
+</div>
+
+<div class="card">
+<p>Our leads doubled after the redesign launch.</p>
+</div>
+
+<div class="card">
+<p>Professional communication and stunning UI.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="contact">
+<div class="container">
+<h2 class="title">Contact Us</h2>
+
+<div class="grid contact">
+
+<div class="card">
+<h3>Let's Build Something Great</h3>
+<p>Email: hello@ragadesigners.com</p>
+<p>Phone: +91 98765 43210</p>
+</div>
+
+<form class="card">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button class="btn">Send Message</button>
+</form>
+
+</div>
+</div>
+</section>
+
+
+<footer>
+© 2026 Raga Designers. All Rights Reserved.
+</footer>
+
+<script>
+
+
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("show");
+}
+
+const portfolioData = [
+{img:"https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"},
+{img:"https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"},
+{img:"https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"}
+];
+
+const grid = document.getElementById("portfolioGrid");
+
+portfolioData.forEach(item=>{
+grid.innerHTML += `
+<div class="work" style="background-image:url('${item.img}')"></div>
+`;
+});
+
+</script>
+</body>
+</html>
